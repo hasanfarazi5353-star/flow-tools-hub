@@ -1,0 +1,6 @@
+{
+  "name": "ToolHub - Free Online Tools Hub",
+  "description": "Flow Tools Hub by SmartFlow BD — 100% Free, Zero-Cost Client-Side Online Tools Suite created by Hasan Farazi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
